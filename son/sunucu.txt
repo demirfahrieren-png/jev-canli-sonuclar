@@ -1,5 +1,5 @@
-yayin_zamani_utc: 2026-11-30T05:21:28Z
+yayin_zamani_utc: 2026-12-01T05:21:28Z
 kod_surumu: 2860edb
 zamanlayici: active
 durdur_dosyasi: yok
-disk_kullanimi: 16%
+disk_kullanimi: 31%

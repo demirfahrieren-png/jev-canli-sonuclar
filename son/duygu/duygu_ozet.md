@@ -2,6 +2,7 @@
 
 | Gün | Korku/Açgözlülük | BTC fonlama (yıllık, 7g) | ETH fonlama | BTC long/short | ETH long/short |
 |---|---|---|---|---|---|
+| 2026-11-30 | 19 (aşırı korku) | %6.2 | %4.5 | 3.25 | 2.79 |
 | 2026-11-29 | 11 (aşırı korku) | %5.9 | %3.6 | 3.02 | 2.68 |
 | 2026-11-28 | 10 (aşırı korku) | %5.1 | %2.9 | 3.00 | 2.52 |
 | 2026-11-27 | 12 (aşırı korku) | %4.0 | %1.2 | 2.49 | 2.14 |
@@ -15,6 +16,5 @@
 | 2026-11-19 | 10 (aşırı korku) | %4.1 | %2.3 | 3.60 | 2.94 |
 | 2026-11-18 | 11 (aşırı korku) | %4.1 | %1.9 | 2.77 | 2.57 |
 | 2026-11-17 | 12 (aşırı korku) | %4.5 | %1.7 | 2.62 | 2.52 |
-| 2026-11-16 | 10 (aşırı korku) | %5.7 | %2.2 | 3.05 | 2.56 |
 
 Veri: alternative.me Korku ve Açgözlülük Endeksi; Binance vadeli işlem verisi.
