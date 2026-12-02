@@ -1,14 +1,14 @@
 # Ajan kurulu özeti (gölge mod — emir yok)
 
-Güncelleme: 2026-12-01T00:36+00:00 · Toplam karar: 32 · Ölçüm: 5 gün sonraki kapanış, eşik ±%1
+Güncelleme: 2026-12-02T00:38+00:00 · Toplam karar: 34 · Ölçüm: 5 gün sonraki kapanış, eşik ±%1
 
 ## İsabet
 
 | Kırılım | Karar | İsabet |
 |---|---|---|
-| BTCUSDT | 16 | %73 (8/11) |
-| ETHUSDT | 16 | %82 (9/11) |
-| SELL | 32 | %77 (17/22) |
+| BTCUSDT | 17 | %75 (9/12) |
+| ETHUSDT | 17 | %83 (10/12) |
+| SELL | 34 | %79 (19/24) |
 
 En az 20 ölçülmüş karar olmadan isabet oranına güvenmeyin.
 
@@ -16,6 +16,8 @@ En az 20 ölçülmüş karar olmadan isabet oranına güvenmeyin.
 
 | Gün | Sembol | Not | Kayıt | Fiyat | 5g getiri | Haklı mı |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | BTCUSDT | Underweight | SELL | 59696.32 | bekliyor | — |
+| 2026-12-01 | ETHUSDT | Underweight | SELL | 1663.52 | bekliyor | — |
 | 2026-11-30 | BTCUSDT | Underweight | SELL | 59612.76 | bekliyor | — |
 | 2026-11-30 | ETHUSDT | Underweight | SELL | 1665.49 | bekliyor | — |
 | 2026-11-29 | BTCUSDT | Underweight | SELL | 60013.02 | bekliyor | — |
@@ -24,8 +26,8 @@ En az 20 ölçülmüş karar olmadan isabet oranına güvenmeyin.
 | 2026-11-28 | ETHUSDT | Underweight | SELL | 1647.40 | bekliyor | — |
 | 2026-11-27 | BTCUSDT | Underweight | SELL | 59923.10 | bekliyor | — |
 | 2026-11-27 | ETHUSDT | Underweight | SELL | 1662.48 | bekliyor | — |
-| 2026-11-26 | BTCUSDT | Underweight | SELL | 60577.18 | bekliyor | — |
-| 2026-11-26 | ETHUSDT | Underweight | SELL | 1689.85 | bekliyor | — |
+| 2026-11-26 | BTCUSDT | Underweight | SELL | 60577.18 | -1.5% | evet |
+| 2026-11-26 | ETHUSDT | Underweight | SELL | 1689.85 | -1.6% | evet |
 | 2026-11-25 | BTCUSDT | Underweight | SELL | 60458.01 | -1.4% | evet |
 | 2026-11-25 | ETHUSDT | Underweight | SELL | 1692.65 | -1.6% | evet |
 | 2026-11-24 | BTCUSDT | Underweight | SELL | 59832.00 | +0.3% | hayır |
@@ -34,5 +36,3 @@ En az 20 ölçülmüş karar olmadan isabet oranına güvenmeyin.
 | 2026-11-23 | ETHUSDT | Underweight | SELL | 1710.65 | -3.7% | evet |
 | 2026-11-22 | BTCUSDT | Underweight | SELL | 61271.08 | -2.2% | evet |
 | 2026-11-22 | ETHUSDT | Underweight | SELL | 1724.33 | -3.6% | evet |
-| 2026-11-21 | BTCUSDT | Underweight | SELL | 60215.77 | +0.6% | hayır |
-| 2026-11-21 | ETHUSDT | Underweight | SELL | 1685.63 | +0.3% | hayır |
