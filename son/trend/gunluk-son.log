@@ -33,3 +33,5 @@
 2026-12-02T00:06:10+00:00 çalıştı: {"durduruldu": false, "islenen": 1, "eski_atlanan": 0, "yeni_islem": 0, "yeni_red": 0, "son_bar": "2026-12-02T00:00:00+00:00", "varlik": "500.00"}
 2026-12-02T06:05:50+00:00 çalıştı: {"durduruldu": false, "islenen": 0, "eski_atlanan": 0, "yeni_islem": 0, "yeni_red": 0, "son_bar": "2026-12-02T00:00:00+00:00", "varlik": "500.00"}
 2026-12-03T00:06:26+00:00 çalıştı: {"durduruldu": false, "islenen": 1, "eski_atlanan": 0, "yeni_islem": 0, "yeni_red": 0, "son_bar": "2026-12-03T00:00:00+00:00", "varlik": "500.00"}
+2026-12-03T06:05:26+00:00 çalıştı: {"durduruldu": false, "islenen": 0, "eski_atlanan": 0, "yeni_islem": 0, "yeni_red": 0, "son_bar": "2026-12-03T00:00:00+00:00", "varlik": "500.00"}
+2026-12-04T00:05:20+00:00 çalıştı: {"durduruldu": false, "islenen": 1, "eski_atlanan": 0, "yeni_islem": 0, "yeni_red": 0, "son_bar": "2026-12-04T00:00:00+00:00", "varlik": "500.00"}
