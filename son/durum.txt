@@ -1,13 +1,13 @@
 Klasör             : /var/lib/jev/canli
 Başlatma           : 2026-11-13T19:20:43+00:00
-Son işlenen bar    : 2026-12-04 05:00:00+00:00
+Son işlenen bar    : 2026-12-05 05:00:00+00:00
 Acil durdurma      : kapalı
 Eski veri yüzünden işlemsiz geçen bar: 0
 Açık pozisyonlar   : yok
 Nakit              : 489.26 USDT
 
 Strateji           : sma-kesisim(BTCUSDT,24/96,oynaklık-hedefi %1.00/gün, 72 bar) + sma-kesisim(ETHUSDT,24/96,oynaklık-hedefi %1.00/gün, 72 bar)
-Dönem              : 2026-11-09 19:00 → 2026-12-04 05:00 (587 bar)
+Dönem              : 2026-11-09 19:00 → 2026-12-05 05:00 (611 bar)
 Ayarlar            : taker %0.100 / maker %0.100, kayma 5 bps, yürütme next_bar, işlem kuralları açık, risk açık, likidite sınırı 1.00%
 Başlangıç / bitiş  : 500.00 USDT → 489.26 USDT
 Toplam getiri      : -2.15%
@@ -21,7 +21,7 @@ Reddedilen öneri   : 0
 Not: geçmiş sonuç gelecekteki getiriyi göstermez.
 
 Karar isabeti (24 bar sonrası, eşik %0.30)
-Ölçülen karar      : 11 (veri bittiği için ölçülemeyen 1)
-Genel isabet       : %27.3
-Karar türüne göre  : AL 6 karar / %0.0, SAT 5 karar / %60.0
+Ölçülen karar      : 12 (veri bittiği için ölçülemeyen 0)
+Genel isabet       : %33.3
+Karar türüne göre  : AL 6 karar / %0.0, SAT 6 karar / %66.7
 Güven puanı olan karar yok; kalibrasyon tablosu çıkarılamadı.
