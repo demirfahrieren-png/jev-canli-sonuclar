@@ -1,21 +1,21 @@
 Klasör             : /var/lib/jev/canli
 Başlatma           : 2026-11-13T19:20:43+00:00
-Son işlenen bar    : 2026-12-09 05:00:00+00:00
+Son işlenen bar    : 2026-12-10 05:00:00+00:00
 Acil durdurma      : kapalı
 Eski veri yüzünden işlemsiz geçen bar: 0
 Açık pozisyonlar   : ETHUSDT 0.03430000, BTCUSDT 0.00105000
 Nakit              : 389.47 USDT
 
 Strateji           : sma-kesisim(BTCUSDT,24/96,oynaklık-hedefi %1.00/gün, 72 bar) + sma-kesisim(ETHUSDT,24/96,oynaklık-hedefi %1.00/gün, 72 bar)
-Dönem              : 2026-11-09 19:00 → 2026-12-09 05:00 (707 bar)
+Dönem              : 2026-11-09 19:00 → 2026-12-10 05:00 (731 bar)
 Ayarlar            : taker %0.100 / maker %0.100, kayma 5 bps, yürütme next_bar, işlem kuralları açık, risk açık, likidite sınırı 1.00%
-Başlangıç / bitiş  : 500.00 USDT → 488.21 USDT
-Toplam getiri      : -2.36%
+Başlangıç / bitiş  : 500.00 USDT → 491.48 USDT
+Toplam getiri      : -1.70%
 En büyük düşüş     : 3.49%
 İşlem (al/sat)     : 14 (8/6) — piyasa 14
 Kazanan satış oranı: 0.00%
 Gerçekleşen K/Z    : -10.74 USDT
-Açık pozisyon K/Z  : -1.05 USDT (BTCUSDT, ETHUSDT açık)
+Açık pozisyon K/Z  : 2.22 USDT (BTCUSDT, ETHUSDT açık)
 Ödenen komisyon    : 0.69 USDT (başlangıcın 0.14%)
 Reddedilen öneri   : 0
 Not: geçmiş sonuç gelecekteki getiriyi göstermez.
