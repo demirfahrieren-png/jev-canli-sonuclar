@@ -1,27 +1,27 @@
 Klasör             : /var/lib/jev/canli
 Başlatma           : 2026-11-13T19:20:43+00:00
-Son işlenen bar    : 2026-12-11 05:00:00+00:00
+Son işlenen bar    : 2026-12-12 05:00:00+00:00
 Acil durdurma      : kapalı
 Eski veri yüzünden işlemsiz geçen bar: 0
-Açık pozisyonlar   : ETHUSDT 0.03430000
-Nakit              : 439.12 USDT
+Açık pozisyonlar   : yok
+Nakit              : 488.89 USDT
 
 Strateji           : sma-kesisim(BTCUSDT,24/96,oynaklık-hedefi %1.00/gün, 72 bar) + sma-kesisim(ETHUSDT,24/96,oynaklık-hedefi %1.00/gün, 72 bar)
-Dönem              : 2026-11-09 19:00 → 2026-12-11 05:00 (755 bar)
+Dönem              : 2026-11-09 19:00 → 2026-12-12 05:00 (779 bar)
 Ayarlar            : taker %0.100 / maker %0.100, kayma 5 bps, yürütme next_bar, işlem kuralları açık, risk açık, likidite sınırı 1.00%
-Başlangıç / bitiş  : 500.00 USDT → 488.92 USDT
+Başlangıç / bitiş  : 500.00 USDT → 488.89 USDT
 Toplam getiri      : -2.22%
 En büyük düşüş     : 3.49%
-İşlem (al/sat)     : 15 (8/7) — piyasa 15
+İşlem (al/sat)     : 16 (8/8) — piyasa 16
 Kazanan satış oranı: 0.00%
-Gerçekleşen K/Z    : -11.01 USDT
-Açık pozisyon K/Z  : -0.07 USDT (ETHUSDT açık)
-Ödenen komisyon    : 0.74 USDT (başlangıcın 0.15%)
+Gerçekleşen K/Z    : -11.11 USDT
+Açık pozisyon K/Z  : 0.00 USDT
+Ödenen komisyon    : 0.79 USDT (başlangıcın 0.16%)
 Reddedilen öneri   : 0
 Not: geçmiş sonuç gelecekteki getiriyi göstermez.
 
 Karar isabeti (24 bar sonrası, eşik %0.30)
-Ölçülen karar      : 14 (veri bittiği için ölçülemeyen 1)
-Genel isabet       : %28.6
-Karar türüne göre  : AL 8 karar / %0.0, SAT 6 karar / %66.7
+Ölçülen karar      : 15 (veri bittiği için ölçülemeyen 1)
+Genel isabet       : %33.3
+Karar türüne göre  : AL 8 karar / %0.0, SAT 7 karar / %71.4
 Güven puanı olan karar yok; kalibrasyon tablosu çıkarılamadı.
